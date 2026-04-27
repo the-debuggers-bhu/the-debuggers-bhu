@@ -46,7 +46,7 @@ Meet the minds behind the club! (Feel free to click on our profiles to connect)
 
 | Profile | Name | Position / Role | Superpower (Domain) | Connect |
 | :---: | :--- | :--- | :--- | :---: |
-| <img src="https://github.com/identicons/president.png" width="50" style="border-radius:50%"/> | **[Name Here]** | 👑 President | Full-Stack & System Design | [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](#) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](#) |
+| <img src="https://github.com/identicons/president.png" width="50" style="border-radius:50%"/> | **Ambuj Singh** | Secretary | Full-Stack & System Design | [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](#) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](#) |
 | <img src="https://github.com/identicons/vp.png" width="50" style="border-radius:50%"/> | **[Name Here]** | 🎯 Vice President | Competitive Programming | [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](#) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](#) |
 | <img src="https://github.com/identicons/techlead.png" width="50" style="border-radius:50%"/> | **[Name Here]** | 💻 Tech Lead | AI / Machine Learning | [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](#) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](#) |
 | <img src="https://github.com/identicons/events.png" width="50" style="border-radius:50%"/> | **[Name Here]** | 📅 Event Coordinator | Community & PR | [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](#) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](#) |
@@ -55,14 +55,6 @@ Meet the minds behind the club! (Feel free to click on our profiles to connect)
 *(Pro-tip: Replace the image `src` with the actual GitHub avatar URLs of your members!)*
 
 ---
-
-## 📈 Organization Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=the-debuggers-bhu&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdf8" alt="GitHub Stats" />
-  <br><br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=the-debuggers-bhu&theme=tokyonight&hide_border=true&title_color=38bdf8" alt="GitHub Streak" />
-</div>
 
 ---
 
