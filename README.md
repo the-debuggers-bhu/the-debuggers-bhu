@@ -1,7 +1,7 @@
 # 👾 Welcome to The Debuggers Coding Club! 🚀
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=We%20Are%20The%20Debuggers&fontSize=50&fontAlignY=35&desc=Code.%20Debug.%20Innovate.%20Repeat.&descAlignY=55&descAlign=50" alt="Header Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=We%20Are%20The%20Debuggers%20:%20Coding%20Club&fontSize=50&fontAlignY=35&desc=Code.%20Debug.%20Innovate.%20Repeat.&descAlignY=55&descAlign=50" alt="Header Banner" width="100%" />
 </div>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ## 🌟 About Us
 
-We are **The Debuggers**, the premier coding community driven by passion, logic, and late-night coffee. Based out of BHU, our mission is to foster a culture of competitive programming, open-source development, and cutting-edge tech exploration among students. 
+We are **The Debuggers**, the premier coding community driven by passion, logic, and late-night coffee. Based out of **BHU**, our mission is to foster a culture of competitive programming, open-source development, and cutting-edge tech exploration among students. 
 
 Whether it's squashing a sneaky bug in production, dominating a hackathon, or building tools that matter, we do it together. 
 
@@ -46,8 +46,8 @@ Meet the minds behind the club! (Feel free to click on our profiles to connect)
 
 | Profile | Name | Position / Role | Superpower (Domain) | Connect |
 | :---: | :--- | :--- | :--- | :---: |
-| <img src="https://github.com/identicons/president.png" width="50" style="border-radius:50%"/> | **Ambuj Singh** | Secretary | Full-Stack & System Design | [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](#) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](#) |
-| <img src="https://github.com/identicons/vp.png" width="50" style="border-radius:50%"/> | **[Name Here]** | 🎯 Vice President | Competitive Programming | [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](#) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](#) |
+| <img src="https://avatars.githubusercontent.com/u/260357545?s=400&u=655c989e02618134199efa069ca72c328362ce9d&v=4" width="50" style="border-radius:50%"/> | **Ambuj Singh** | Founder & Secretary | Full-Stack Developer | [![https://github.com/aj-6396](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](https://github.com/aj-6396) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ambujsingh07/) |
+| <img src="https://avatars.githubusercontent.com/u/230352824?v=4" width="50" style="border-radius:50%"/> | **Sumit Kumar** | Coordinator | Community & PR | [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](https://github.com/sumitkumar739382-dotcom) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](#) |
 | <img src="https://github.com/identicons/techlead.png" width="50" style="border-radius:50%"/> | **[Name Here]** | 💻 Tech Lead | AI / Machine Learning | [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](#) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](#) |
 | <img src="https://github.com/identicons/events.png" width="50" style="border-radius:50%"/> | **[Name Here]** | 📅 Event Coordinator | Community & PR | [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](#) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](#) |
 | <img src="https://github.com/identicons/design.png" width="50" style="border-radius:50%"/> | **[Name Here]** | 🎨 UI/UX & Design Lead | Product Design | [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](#) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](#) |
